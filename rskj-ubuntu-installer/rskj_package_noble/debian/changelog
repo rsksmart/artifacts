@@ -1,3 +1,14 @@
+rskj (10.0.0~noble) noble; urgency=medium
+
+  * This release includes the Cardamom network upgrade as specified in RSKIP-694.
+  * Enforce release transaction size limit (RSKIP-378)
+  * PowPeg migration to multiple outputs (RSKIP-455)
+  * Deterministic selection of the next pegout to confirm (RSKIP-559)
+  * New pegout registration method (RSKIP-643)
+  * Direct precompile call failure semantics (RSKIP-692)
+
+ -- IOV Labs Support <support@iovlabs.org>  Wed, 16 Dec 2026 10:40:00 -0300
+
 rskj (9.0.5~noble) noble; urgency=medium
 
   * Security: JDK Base64 intrinsic mitigation (CVE-2026-114938), by @fmacleal in #3840.
